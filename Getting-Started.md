@@ -38,11 +38,11 @@ pyinstaller --noconfirm --onefile --name "sneky" --icon icon.ico --add-data game
 ### beta 1.2.0 - v1.2.1
 #### Windows
 ```
-pyinstaller --noconfirm --onefile --name "sneky" --icon icon.ico --add-data game.py;. --add-data updater.py;. --add-data logger.py;. --add-data menu.py;. --add-data audio;audio/ --add-data fonts;fonts/ --add-data images;images/ main.py
+pyinstaller --noconfirm --onefile --name "sneky" --icon icon.ico --add-data game.py;. --add-data logger.py;. --add-data menu.py;. --add-data audio;audio/ --add-data fonts;fonts/ --add-data images;images/ main.py
 ```
 #### macOS & Linux
 ```
-pyinstaller --noconfirm --onefile --name "sneky" --icon icon.ico --add-data game.py:. --add-data updater.py:. --add-data logger.py:. --add-data menu.py:. --add-data audio:audio/ --add-data fonts:fonts/ --add-data images:images/ main.py
+pyinstaller --noconfirm --onefile --name "sneky" --icon icon.ico --add-data game.py:. --add-data logger.py:. --add-data menu.py:. --add-data audio:audio/ --add-data fonts:fonts/ --add-data images:images/ main.py
 ```
 
 Run that, and in the `dist` folder of the repo folder, there should be a file called `sneky`. Now you can share it with your friends who doesn't have Python!
