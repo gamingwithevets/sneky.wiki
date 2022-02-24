@@ -1,1 +1,0 @@
-[Back to the Main Page](https://github.com/gamingwithevets/sneky/wiki/Home)
