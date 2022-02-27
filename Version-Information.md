@@ -52,7 +52,7 @@ Then, if I find one, I'll be sure to check it out!
 Linux, or Ubuntu, is the **first non-Windows platform** Sneky got ported to.  
 Some modifications need to be made for the port:
 
-The equivalent to Windows' `%LOCALAPPDATA%` is `~/.config`. Sneky is currently (still) using `/opt` to store settings and logs, however this directory *is* ` root-protected, which means Linux ports of Sneky that use `/opt` require the `sudo` command to run.
+The equivalent to Windows' `%LOCALAPPDATA%` is `~/.config`. Sneky is currently (still) using `/opt` to store settings and logs, however this directory is **root-protected**, which means Linux ports of Sneky that use `/opt` require the `sudo` command to run.
 
 Linux's file system appears to be case-sensitive, whilst Windows' file systems (NTFS and FAT32) are not.  
 This makes Python code for Windows:
