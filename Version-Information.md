@@ -23,7 +23,7 @@ And now, I decided to make something new: a logger. It will log game events to a
 
 Then, in early December, I uploaded Sneky build Beta 1.0.4 to GitHub. Then I decided GitHub would be the place where I will release Sneky releases on.
 
-At some point, Severus didn't work on Sneky as often, probably due to his programming class. And then he stopped developing Sneky entirely, so I was entirely on my own.  
+At some point, Severus didn't work on Sneky as often, probably due to his programming class. And then he stopped developing Sneky entirely, so I was on my own.  
 I added sound effects, the volume menu, the Clear Data menu, etc. Now it appears that I am the main and only developer of Sneky now.
 
 And that brings us to today. As of writing this, it's February 2022, and I'm also not working on Sneky often due to school work. But in summer, I'll probably have a lot of time to fulfill my ideas and make Sneky an even **better** game.
