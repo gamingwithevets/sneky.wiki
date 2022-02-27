@@ -24,7 +24,7 @@ Then, he had this cool idea: **Modes**. The game would have 6 modes. The first m
 Funny enough, one day I asked him what the name of the *De Snake* mode means. And he explained, and I understood the name; it was basically Sneky's Debug Mode that has a (probably *not **THAT** funny*) pun in its name.  
 Plus, the snake would get different colors depending on what mode you're in, so I had to remove the background color from the face sprites to compensate.
 
-Severus' original Angry Apple mode is kind of different: If you run out of the border, you get a point. If the snake eats you, you *lose a point*. I changed the mode slightly so that when the snake eats you, **you will die**.
+Severus' original Angry Apple mode is kind of different: If you run out of the border, you get a point. If the snake eats you, you *lose a point*. I changed the mode slightly so that when the snake eats you, **you will die**.  
 After Angry Apple mode was changed, I made the opposite of the death snake face: the happy snake face, which would appear when the snake eats the apple.  
 At first, you need to spam the directional keys for the apple to move. Severus then wrote code so that you can hold down the directional keys to move the apple.
 
