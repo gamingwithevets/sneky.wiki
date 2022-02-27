@@ -8,7 +8,7 @@ This is what it looks like (I have posted this on [my Discord server](https://di
 ![Old Sneky.](https://cdn.discordapp.com/attachments/885798046460411925/913078420148211822/snake.png)
 
 Then, Severus found a [Pygame menu template](https://github.com/christiand37/youtubetutorials/tree/master/Menu%20System) by [ChristianD37](https://github.com/christiand37), known on [YouTube](https://youtube.com) as [CDcodecs](https://www.youtube.com/c/ChristianDuenas), through [one of his tutorials](https://www.youtube.com/playlist?list=PLVFWKkB2K-TmYDRlFFm-RkhZNNj0waXw5) and incorporated it in Sneky. This is probably the hardest part of development in my opinion, as we had to port the old code into this new menu system.  
-The hardest thing to port was the game over screen. We didn't know why the code failed. So Severus made new code with the new functions from thr menu template. I decided to keep the leftover code from the old Sneky build, so if the game blows up, websites like [The Cutting Room Floor](https://tcrf.net) would surely datamine the game and find them. I even left a little message for them in later releases of Sneky; you **can** find them in the code right now.
+The hardest thing to port was the game over screen. We didn't know why the code failed. So Severus made new code with the new functions from the menu template. I decided to keep the leftover code from the old Sneky build, so if the game blows up, websites like [The Cutting Room Floor](https://tcrf.net) would surely datamine the game and find them. I even left a little message for them in later releases of Sneky; you **can** find them in the code right now.
 ```python
 # <unused content type> -- congratulations on finding this dataminers!
 # also, hello to all that's seeing this through TCRF or the Hidden Palace!
@@ -17,11 +17,16 @@ The hardest thing to port was the game over screen. We didn't know why the code 
 And then, thanks to Severus studying the code from other Snake projects, Sneky was officially born. Interestingly enough, Severus was the one to come up with the Sneky name.
 
 Then, he had this cool idea: **Modes**. The game would have 6 modes. The first mode, Classic, would be plain ol' Snake. The other 5 modes were *interesting*. He then added the mode menu, then the 5 new options for the modes plus the modes itself, except for the Angry Apple mode.  
-Funny enough, one day I asked him what the *De Snake* mode means. And he explained, and I understood the name; it was basically Debug Mode that's accessible without code modifications; in my perspective, it's like a mode for cheaters, as I always use Debug Mode in games to cheat.
+Funny enough, one day I asked him what the name of the *De Snake* mode means. And he explained, and I understood the name; it was basically Sneky's Debug Mode that has a (probably *not **THAT** funny*) pun in its name.
 
 And now, I decided to make something new: a logger. It will log game events to a log file. This proved to be kinda helpful for me and Severus.
 
-(to be continued...)
+Then, in early December, I uploaded Sneky build Beta 1.0.4 to GitHub. Then I decided GitHub would be the place where I will release Sneky releases on.
+
+At some point, Severus didn't work on Sneky as often, probably due to his programming class. And then he stopped developing Sneky entirely, so I was entirely on my own.  
+I added sound effects, the volume menu, the Clear Data menu, etc. Now it appears that I am the main and only developer of Sneky now.
+
+And that brings us to today. As of writing this, it's February 2022, and I'm also not working on Sneky often due to school work. But in summer, I'll probably have a lot of time to fulfill my ideas and make Sneky an even **better** game.
 
 # Original release
 Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are Windows only**.  
