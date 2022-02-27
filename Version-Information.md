@@ -13,10 +13,15 @@ The hardest thing to port was the game over screen. We didn't know why the code 
 # <unused content type> -- congratulations on finding this dataminers!
 # also, hello to all that's seeing this through TCRF or the Hidden Palace!
 ```
+
+And then, thanks to Severus studying the code from other Snake projects, Sneky was officially born. Interestingly enough, Severus was the one to come up with the Sneky name.
+
+Then, he had this cool idea: Modes. The game would have 6 modes. The first mode, Classic, would be plain ol' Snake. The other 5 modes were *interesting*. He then added the mode menu, then the 5 new options for the modes plus the modes itself, except for the Angry Apple mode.  
+Funny enough, one day I asked him what the *De Snake* mode means. Amd he explained, and I understood the name; it was basically Debug Mode that's accessible without code modifications; in my perspective, it's like a mode for cheaters, as I always use Debug Mode in games to cheat.
+
 (to be continued...)
 
-
-# Windows
+# Original release
 Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are Windows only**.  
 Plus, up until v1.0.0b, Sneky had to be **built from scratch**.  
 Thankfully, Sneky is *not* made in C or C++, so getting it to run is pretty simple, plus you don't need GCC or a Linux-based terminal.
