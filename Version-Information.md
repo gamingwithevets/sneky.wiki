@@ -2,7 +2,7 @@ This page documents the versions of Sneky, as well as the history of Sneky.
 
 # History
 I (GamingWithEvets) and my brother, [SeverusFate/Severus Jake](https://github.com/severusjake), started developing Sneky in November 2020 after finishing [our latest Snake project](https://github.com/gamingwithevets/snake).  
-At this time, it was just another Snake project so it didn't have the Sneky name yet, but this time it would be coded completely **from scratch**
+At this time, it was just another Snake project so it didn't have the Sneky name yet, but this time it would be coded completely **from scratch**.  
 This is what it looks like (I have posted this on [my Discord server](https://discord.gg/S4GQg5fEHN)):
 
 ![Old Sneky.](https://cdn.discordapp.com/attachments/885798046460411925/913078420148211822/snake.png)
