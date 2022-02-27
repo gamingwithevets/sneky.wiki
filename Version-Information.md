@@ -3,12 +3,16 @@ This page documents the versions of Sneky, as well as the history of Sneky.
 # History
 I (GamingWithEvets) and my brother, [SeverusFate/Severus Jake](https://github.com/severusjake), started developing Sneky in November 2020 after finishing [our latest Snake project](https://github.com/gamingwithevets/snake).  
 At this time, it was just another Snake project so it didn't have the Sneky name yet, but this time it would be coded completely **from scratch**.  
+I remember that time when Severus asked me to make a 20x20 snake face pixel art. I decided to make different graphics for the snake looking in different directions (so it would be unique) and a death face.
 This is what it looks like (I have posted this on [my Discord server](https://discord.gg/S4GQg5fEHN)):
 
 ![Old Sneky.](https://cdn.discordapp.com/attachments/885798046460411925/913078420148211822/snake.png)
+It isn't good, but it's a great start.
+
+Severus and I then updated the game, but keeping the original script, which means **NOT** keeping anything aside from that script.
 
 Then, Severus found a [Pygame menu template](https://github.com/christiand37/youtubetutorials/tree/master/Menu%20System) by [ChristianD37](https://github.com/christiand37), known on [YouTube](https://youtube.com) as [CDcodecs](https://www.youtube.com/c/ChristianDuenas), through [one of his tutorials](https://www.youtube.com/playlist?list=PLVFWKkB2K-TmYDRlFFm-RkhZNNj0waXw5) and incorporated it in Sneky. This is probably the hardest part of development in my opinion, as we had to port the old code into this new menu system.  
-The hardest thing to port was the game over screen. We didn't know why the code failed. So Severus made new code with the new functions from the menu template. I decided to keep the leftover code from the old Sneky build, so if the game blows up, websites like [The Cutting Room Floor](https://tcrf.net) would surely datamine the game and find them. I even left a little message for them in later releases of Sneky; you **can** find them in the code right now.
+The hardest thing to port was the game over screen. We didn't know why the code failed, so Severus made new code with the new functions from the menu template. I decided to keep the leftover code from the old Sneky build, so if the game blows up, websites like [The Cutting Room Floor](https://tcrf.net) would surely datamine the game and find them. I even left a little message for them in later releases of Sneky; you **can** find them in the code right now.
 ```python
 # <unused content type> -- congratulations on finding this dataminers!
 # also, hello to all that's seeing this through TCRF or the Hidden Palace!
@@ -17,7 +21,12 @@ The hardest thing to port was the game over screen. We didn't know why the code 
 And then, thanks to Severus studying the code from other Snake projects, Sneky was officially born. Interestingly enough, Severus was the one to come up with the Sneky name.
 
 Then, he had this cool idea: **Modes**. The game would have 6 modes. The first mode, Classic, would be plain ol' Snake. The other 5 modes were *interesting*. He then added the mode menu, then the 5 new options for the modes plus the modes itself, except for the Angry Apple mode.  
-Funny enough, one day I asked him what the name of the *De Snake* mode means. And he explained, and I understood the name; it was basically Sneky's Debug Mode that has a (probably *not **THAT** funny*) pun in its name.
+Funny enough, one day I asked him what the name of the *De Snake* mode means. And he explained, and I understood the name; it was basically Sneky's Debug Mode that has a (probably *not **THAT** funny*) pun in its name.  
+Plus, the snake would get different colors depending on what mode you're in, so I had to remove the background color from the face sprites to compensate.
+
+Severus' original Angry Apple mode is kind of different: If you run out of the border, you get a point. If the snake eats you, you *lose a point*. I changed the mode slightly so that when the snake eats you, **you will die**.
+After Angry Apple mode was changed, I made the opposite of the death snake face: the happy snake face, which would appear when the snake eats the apple.  
+At first, you need to spam the directional keys for the apple to move. Severus then wrote code so that you can hold down the directional keys to move the apple.
 
 And now, I decided to make something new: a logger. It will log game events to a log file. This proved to be kinda helpful for me and Severus.
 
