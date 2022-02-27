@@ -2,13 +2,19 @@ This page documents the versions of Sneky, as well as the history of Sneky.
 
 # History
 I (GamingWithEvets) and my brother, [SeverusFate/Severus Jake](https://github.com/severusjake), started developing Sneky in November 2020 after finishing [our latest Snake project](https://github.com/gamingwithevets/snake).  
+At this time, it was just another Snake project so it didn't have the Sneky name yet, but this time it would be coded completely **from scratch**
 This is what it looks like (I have posted this on [my Discord server](https://discord.gg/S4GQg5fEHN)):
 
 ![Old Sneky.](https://cdn.discordapp.com/attachments/885798046460411925/913078420148211822/snake.png)
 
 Then, Severus found a [Pygame menu template](https://github.com/christiand37/youtubetutorials/tree/master/Menu%20System) by [ChristianD37](https://github.com/christiand37), known on [YouTube](https://youtube.com) as [CDcodecs](https://www.youtube.com/c/ChristianDuenas), through [one of his tutorials](https://www.youtube.com/playlist?list=PLVFWKkB2K-TmYDRlFFm-RkhZNNj0waXw5) and incorporated it in Sneky. This is probably the hardest part of development in my opinion, as we had to port the old code into this new menu system.  
+The hardest thing to port was the game over screen. We didn't know why the code failed. So Severus made new code with the new functions from thr menu template. I decided to keep the leftover code from the old Sneky build, so if the game blows up, websites [The Cutting Room Floor](https://tcrf.net) would document them. I even left a little message for them in later releases of Sneky; you **can** find them in the code right now.
+```python
+# <unused content type> -- congratulations on finding this dataminers!
+# also, hello to all that's seeing this through TCRF or the Hidden Palace!
+```
+(to be continued...)
 
-(to be continued)
 
 # Windows
 Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are Windows only**.  
