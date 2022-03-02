@@ -50,12 +50,18 @@ try
                 return False, False, True, None, None, None (unofficial/development version)
             endIf
         catch
-        return False, False, True, None, None, None (unofficial/development version)
+            return False, False, True, None, None, None (unofficial/development version)
     endIf
     set response = current Sneky version information (sent from GitHub REST API)
     set currvertime = response['published_at'] (time the release was published)
     if prerelease == False
         set response = latest non-prerelease Sneky version and its information (sent from GitHub REST API)
+        try
+            if response['message'] == [API rate limit exceeded message]
+                return False, True, False, None, None, None (error)
+            endIf
+        catch
+            Go to the next line of code
         if response['tag_name'] != "v" + currver (vX.X.X[-devX]) && response['published_at'] > currvertime
             return True, False, False, 'v.' + response['tag_name'][1:] (vX.X.X[-devX]), response['name'], response['body'] (update available)
         else
@@ -64,6 +70,12 @@ try
     else
         foreach (version in versions)
             set response = information of Sneky version (sent from GitHub REST API)
+            try
+                if response['message'] == [API rate limit exceeded message]
+                    return False, True, False, None, None, None (error)
+                endIf
+            catch
+                Go to the next line of code
             if currvertime < response['published_at']
                 return True, False, False, 'v.' + response['tag_name'][1:] (vX.X.X[-devX]), response['name'], response['body'] (update available)
             else
