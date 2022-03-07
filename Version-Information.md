@@ -42,6 +42,8 @@ Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are W
 Plus, up until v1.0.0b, Sneky had to be **built from scratch**.  
 Thankfully, Sneky is *not* made in C or C++, so getting it to run is pretty simple, plus you don't need GCC or a Linux-based terminal.
 
+Today, *some* development builds still have to be built from scratch, but that's no problem.
+
 # Ports
 ## macOS
 A macOS port *is* planned, but due to me having frustrations with installing macOS on VirtualBox in the past, I probably need a real Mac to make a macOS port.  
