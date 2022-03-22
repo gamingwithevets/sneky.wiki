@@ -46,15 +46,16 @@ Today, *some* development builds still have to be built from scratch, but that's
 
 # Ports
 ## macOS
-A macOS port *is* planned, but due to me having frustrations with installing macOS on VirtualBox in the past, I probably need a real Mac to make a macOS port.  
-So please, if you have a real Mac and have time to build Sneky, **PLEASE open a new issue in the Issues tab** with a title like "**macOS port for Sneky**".  
+Currently a macOS port *is* in the works.  
+A macOS binary *is* planned, but due to me having frustrations with installing macOS on VirtualBox in the past, I probably need a real Mac to make a macOS binary, as well as test the macOS port.  
+So please, if you have a real Mac and have time to build Sneky, **PLEASE open a new issue in the Issues tab** with a title like "**Sneky for macOS**".  
 Then, if I find one, I'll be sure to check it out!
 
 ## Linux/Ubuntu
 Linux, or Ubuntu, is the **first non-Windows platform** Sneky got ported to.  
 Some modifications need to be made for the port:
 
-The equivalent to Windows' `%LOCALAPPDATA%` is `~/.config`. Sneky is currently (still) using `/opt` to store settings and logs, however this directory is **root-protected**, which means Linux ports of Sneky that use `/opt` require the `sudo` command to run.
+The equivalent to Windows' `%LOCALAPPDATA%` is `~/.config`. The newest non-prerelease build of Sneky is currently (still) using `/opt` to store settings and logs, however this directory is **root-protected**, which means Linux ports of Sneky that use `/opt` require the `sudo` command to run. Currently, the newest prerelease builds of Sneky are using `~/.config` for storing logs and settings, but it is unknown whether it is root-protected or not.
 
 Linux's file system appears to be case-sensitive, whilst Windows' file systems (NTFS and FAT32) are not.  
 This makes Python code for Windows:
