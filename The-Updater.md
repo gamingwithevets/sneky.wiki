@@ -20,6 +20,10 @@ Function `check_updates`:
 - Returns a boolean dictionary.
 ```
 try
+    import requests
+catch
+    return no requests module bools
+try
     set versions = []
     try
         set i = 0
@@ -78,5 +82,5 @@ try
             endIf
         endForeach
 catch
-    return False, True, False, None, None, None (error)
+    return error bools
 ```
