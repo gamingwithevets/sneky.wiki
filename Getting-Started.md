@@ -9,7 +9,9 @@ Then, I recommend you update `pip` first. Run `pip install --upgrade pip` to do 
 And, of course, run `pip install pygame`. After that, run `python3 main.py` to start the game!
 
 ## Building a Binary
-If you want to build your own binary, especially for versions older than `v1.0.0b`, first, of course, you need to clone the repo.  
+You can also build a binary. You might wanna do this if I didn't provide a binary for the version you wanna run, or if my binary doesn't work.
+
+First, of course, you need to clone the repo.  
 In addition to Pygame and Python, you need Pyinstaller. To install it, just use `pip install pyinstaller`.
 
 Making a command of your own takes some time, so run this command in the root directory of the repo.  
@@ -34,6 +36,7 @@ pyinstaller --noconfirm --onefile --name "sneky" --icon icon.ico --add-data game
 pyinstaller --noconfirm --onefile --name "sneky" --icon icon.ico --add-data game.py:. --add-data logger.py:. --add-data menu.py:. --add-data audio:audio/ --add-data fonts:fonts/ --add-data images:images/ main.py
 ```
 
-Run that, and in the `dist` folder of the repo folder, there should be a file called `sneky`. Now you can share it with your friends who doesn't have Python!
+Run that, and in the `dist` folder of the repo folder, there should be a file called `sneky`. Now you can use it to play the game and even share it with your friends who doesn't have Python!
 
-After running the command, a `sneky.spec` file will be created as well. After the file is created, you no longer need to use the above commands anymore. Just use `pyinstaller sneky.spec`!
+After running the command, a `sneky.spec` file will be created as well. After the file is created, you no longer need to use the above commands anymore. Just use `pyinstaller sneky.spec`!  
+But of course, if the file is deleted, you *will* have to use the above commands again for `sneky.spec` to be recreated.
