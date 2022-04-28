@@ -36,7 +36,7 @@ Then, in early December, I uploaded Sneky build Beta 1.0.4 to GitHub. Then I dec
 At some point, Severus didn't work on Sneky as often, probably due to his programming class. And then he stopped developing Sneky entirely, so I was on my own.  
 I added sound effects, the volume menu, the Clear Data menu, etc. Now it appears that I am the main and only developer of Sneky now.
 
-And that brings us to today. As of writing this, it's February 2022, and I'm also not working on Sneky often due to school work. But in summer, I'll probably have a lot of time to fulfill my ideas and make Sneky an even **better** game.
+And that brings us to today. As of writing this for the first time, it's February 2022, and I'm also not working on Sneky often due to school work. But in summer, I'll probably have a lot of time to fulfill my ideas and make Sneky an even **better** game.
 
 # Original release
 Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are Windows only**.  
