@@ -40,3 +40,5 @@ Run that, and in the `dist` folder of the repo folder, there should be a file ca
 
 After running the command, a `sneky.spec` file will be created as well. After the file is created, you no longer need to use the above commands anymore. Just use `pyinstaller sneky.spec`!  
 But of course, if the file is deleted, you *will* have to use the above commands again for `sneky.spec` to be recreated.
+
+If you're planning to compile a public (Windows) binary, use Python 3.8.x to compile. These are the last versions to support Windows Vista, 7, and 8, and some users are still using Windows 7 right now. We can't restrict Sneky to only Windows 8.1+ users; that's very unfair!
