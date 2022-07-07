@@ -4,7 +4,7 @@ This page helps you get started with playing Sneky and even building a binary!
 You just need a binary to run Sneky without having to install anything.
 
 If you wanna run the game from source code... well, you can [download the ZIP file](https://github.com/gamingwithevets/sneky/archive/refs/heads/main.zip), or if you prefer the Linux way, use `git clone https://github.com/gamingwithevets/sneky.git`.  
-Then, install Python (I recommend the latest version). First, run `pip`. If the command was not found, don't worry! Run `sudo apt install python3-pip`. Type in your password. Then, if a `This operation will use up XXXX of data` message, input Y and hit Enter.  
+Then, install Python (I recommend the latest version). First, run `pip`. If the command was not found, don't worry! Run `sudo apt install python3-pip`. Type in your password. Then, if a `Do you want to continue?` prompt appears, input Y and hit Enter.  
 Then, I recommend you update `pip` first. Run `pip install --upgrade pip` to do that.  
 And, of course, run `pip install pygame`. After that, run `python3 main.py` to start the game!
 
