@@ -19,21 +19,21 @@ Making a command of your own takes some time, so run this command in the root di
 ### v1.3.0-dev1+
 #### Windows
 ```
-pyinstaller -y -w --F -n sneky -i icon.ico --add-data game.py;. --add-data updater.py;. --add-data logger.py;. --add-data menu.py;. --add-data audio;audio/ --add-data fonts;fonts/ --add-data images;images/ main.py
+pyinstaller -y -w -F -n sneky -i icon.ico --add-data game.py;. --add-data updater.py;. --add-data logger.py;. --add-data menu.py;. --add-data audio;audio/ --add-data fonts;fonts/ --add-data images;images/ main.py
 ```
 #### macOS & Linux
 ```
-pyinstaller -y -w --F -n sneky -i icon.ico --add-data game.py:. --add-data updater.py:. --add-data logger.py:. --add-data menu.py:. --add-data audio:audio/ --add-data fonts:fonts/ --add-data images:images/ main.py
+pyinstaller -y -w -F -n sneky -i icon.ico --add-data game.py:. --add-data updater.py:. --add-data logger.py:. --add-data menu.py:. --add-data audio:audio/ --add-data fonts:fonts/ --add-data images:images/ main.py
 ```
 
 ### beta 1.2.0 - v1.2.1
 #### Windows
 ```
-pyinstaller -y -w --F -n sneky -i icon.ico --add-data game.py;. --add-data logger.py;. --add-data menu.py;. --add-data audio;audio/ --add-data fonts;fonts/ --add-data images;images/ main.py
+pyinstaller -y -w -F -n sneky -i icon.ico --add-data game.py;. --add-data logger.py;. --add-data menu.py;. --add-data audio;audio/ --add-data fonts;fonts/ --add-data images;images/ main.py
 ```
 #### macOS & Linux
 ```
-pyinstaller -y -w --F -n sneky -i icon.ico --add-data game.py:. --add-data logger.py:. --add-data menu.py:. --add-data audio:audio/ --add-data fonts:fonts/ --add-data images:images/ main.py
+pyinstaller -y -w -F -n sneky -i icon.ico --add-data game.py:. --add-data logger.py:. --add-data menu.py:. --add-data audio:audio/ --add-data fonts:fonts/ --add-data images:images/ main.py
 ```
 
 Run that, and in the `dist` folder of the repo folder, there should be a file called `sneky`. Now you can use it to play the game and even share it with your friends who doesn't have Python!
