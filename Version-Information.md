@@ -7,10 +7,9 @@ I remember that time when Severus asked me to make a 20x20 snake face pixel art.
 This is what it looks like (I have posted this on [my Discord server](https://gamingwithevets.github.io/redirector/discord.html)):
 
 ![Old Sneky.](https://cdn.discordapp.com/attachments/885798046460411925/913078420148211822/snake.png)
-It isn't good, but it's a great start.
+It isn't good, but it's a great start. You can play it yourself [here](https://github.com/gamingwithevets/sneky-og).
 
-Severus and I then updated the game, but keeping the original script, which means **NOT** keeping anything aside from that script.  
-EDIT 2022/04/20: I was looking through my old files, and I managed to find the **original** sprites I had drawn for the game. I might release this very early beta build soon.
+Severus and I then updated the game, but keeping the original script, which means **NOT** keeping anything aside from that script. I forgot that the original Sneky art was still on Severus' old laptop where I made them.
 
 Then, Severus found a [Pygame menu template](https://github.com/christiand37/youtubetutorials/tree/master/Menu%20System) by [ChristianD37](https://github.com/christiand37), known on [YouTube](https://youtube.com) as [CDcodecs](https://www.youtube.com/c/ChristianDuenas), through [one of his tutorials](https://www.youtube.com/playlist?list=PLVFWKkB2K-TmYDRlFFm-RkhZNNj0waXw5) and incorporated it in Sneky. This is probably the hardest part of development in my opinion, as we had to port the old code into this new menu system.  
 The hardest thing to port was the game over screen. We didn't know why the code failed, so Severus made new code with the new functions from the menu template. I decided to keep the leftover code from the old Sneky build, so if the game blows up, websites like [The Cutting Room Floor](https://tcrf.net) would surely datamine the game and find them. I even left a little message for them in later releases of Sneky; unfortunately this and all the unused content were removed in v1.2.2 to reduce the filesize.
@@ -22,7 +21,7 @@ The hardest thing to port was the game over screen. We didn't know why the code 
 And then, thanks to Severus studying the code from other Snake projects, Sneky was officially born. Interestingly enough, Severus was the one to come up with the Sneky name.
 
 Then, he had this cool idea: **Modes**. The game would have 6 modes. The first mode, Classic, would be plain ol' Snake. The other 5 modes were *interesting*. He then added the mode menu, then the 5 new options for the modes plus the modes itself, except for the Angry Apple mode.  
-Funny enough, one day I asked him what the name of the *De Snake* mode means. And he explained, and I understood the name; it was basically Sneky's Debug Mode that has a (probably *not **THAT** funny*) pun in its name.  
+Funny enough, one day I asked him what the name of the *De Snake* mode means. And he explained, and I understood the name; it was basically Sneky's Debug Mode that has a (probably *not **that** funny*) pun in its name.  
 Plus, the snake would get different colors depending on what mode you're in, so I had to remove the background color from the face sprites to compensate.
 
 Severus' original Angry Apple mode is kind of different: If you run out of the border, you get a point. If the snake eats you, you *lose a point*. I changed the mode slightly so that when the snake eats you, **you will die**.  
@@ -36,7 +35,9 @@ Then, in early December, I uploaded Sneky build Beta 1.0.4 to GitHub. Then I dec
 At some point, Severus didn't work on Sneky as often, probably due to his programming class. And then he stopped developing Sneky entirely, so I was on my own.  
 I added sound effects, the volume menu, the Clear Data menu, etc. Now it appears that I am the main and only developer of Sneky now.
 
-And that brings us to today. As of writing this for the first time, it's February 2022, and I'm also not working on Sneky often due to school work. But in summer, I'll probably have a lot of time to fulfill my ideas and make Sneky an even **better** game.
+And then more content was added, like a video menu, revamped controls menu, high scores, and even a secret mode.
+
+And here we are today. It's July 2022, and Sneky is kind of abandoned now. I wonder if someday I would come back to Sneky.
 
 # Original release
 Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are Windows only**.  
@@ -56,7 +57,7 @@ Then, if I find one, I'll be sure to check it out!
 Linux, or Ubuntu, is the **first non-Windows platform** Sneky got ported to.  
 Some modifications need to be made for the port:
 
-The equivalent to Windows' `%LOCALAPPDATA%` is `~/.config`. The newest non-prerelease build of Sneky is currently (still) using `/opt` to store settings and logs, however this directory is **root-protected**, which means Linux ports of Sneky that use `/opt` require the `sudo` command to run. Currently, the newest prerelease builds of Sneky are using `~/.config` for storing logs and settings, but it is unknown whether it is root-protected or not.
+The equivalent to Windows' `%LOCALAPPDATA%` is `~/.config`. The newest non-prerelease build of Sneky is currently (still) using `/opt` to store settings and logs, however this directory is **root-protected**, which means Linux ports of Sneky that use `/opt` require the `sudo` command to run. Currently, the newest prerelease builds of Sneky are using `~/.config` for storing logs and settings, which is not root-protected.
 
 Linux's file system appears to be case-sensitive, whilst Windows' file systems (NTFS and FAT32) are not.  
 This makes Python code for Windows:
@@ -72,5 +73,5 @@ True
 False
 ```
 
-Also, the Linux port **does not support** the *Windows Subsystem for Linux*, due to it "not having a video driver", but a Linux binary *can* be built from WSL.  
-But I might be wrong about the Linux port not supporting WSL! if you ran the Linux port of Sneky on WSL without issue, PLEASE post it in **my Discord server** (link above)!
+Also, the Linux port currently **will not run** on the *Windows Subsystem for Linux*, but a Linux binary *can* be built from WSL.  
+But maybe with some tweaks I can get it to run. So, if you ran the Linux port of Sneky on WSL without issue, PLEASE post it in **my Discord server** (link above) and how you did it!
