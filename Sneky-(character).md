@@ -1,6 +1,6 @@
 **Sneky** is the game's protagonist. He usually wears a green color. He can change colors, which will give him different powers.
 
-![Multi-color Sneky](https://raw.githubusercontent.com/gamingwithevets/sneky/main/wiki-art/sneky_multicolor.png)
+![Multi-color Sneky](/images/sneky_multicolor.png)
 
 | Color | Power | Available In |
 |--|--|--|
