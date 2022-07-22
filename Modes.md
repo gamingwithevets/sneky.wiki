@@ -1,6 +1,6 @@
 This page lists all modes of Sneky, as of the latest prerelease build (v1.2.3-dev5).
 
-| Mode name (Normal theme) | Mode name | (Christmas theme) | In-game description (Normal theme) | In-game description (Christmas theme) | Sneky's Color | Requirements to Unlock |
+| Mode name (Normal theme) | Mode name (Christmas theme) | In-game description (Normal theme) | In-game description (Christmas theme) | Sneky's Color | Requirements to Unlock |
 |--|--|--|--|--|--|
 | Classic | Same as Normal theme | You are Sneky! He's hungry and wants to eat some delicious apples. Eat apples to increase your score, and try not to hit the border or yourself! | It's Christmas! Sneky wants Santa's candy cones! Eat 'em and don't touch yourself or the border, or you'll die! | Green | None |
 | Apple Bag | Treat Bag | Multiple apples are spawning! Will Sneky eat them or be hungry? | Santa's giving out more candy cones! Sneky doesn't hesitate to eat 'em! | Super Yellow | 20 points in Classic |
