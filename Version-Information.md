@@ -4,7 +4,7 @@ This page documents the versions of Sneky, as well as the history of Sneky.
 I (GamingWithEvets) and my brother, [SeverusFate/Severus Jake](https://github.com/severusjake), started developing Sneky in November 2020 after finishing [our latest Snake project](https://github.com/gamingwithevets/snake).  
 At this time, it was just another Snake project so it didn't have the Sneky name yet, but this time it would be coded completely **from scratch**.  
 I remember that time when Severus asked me to make a 20x20 snake face pixel art. I decided to make different graphics for the snake looking in different directions (so it would be unique) and a death face.
-This is what it looks like (I have posted this on [my Discord server](https://gamingwithevets.github.io/redirector/discord.html)):
+This is what it looks like (I have posted this on [my Discord server](https://gamingwithevets.github.io/redirector/discord.html), which you should join):
 
 ![Old Sneky.](https://cdn.discordapp.com/attachments/885798046460411925/913078420148211822/snake.png)
 It isn't good, but it's a great start. You can play it yourself [here](https://github.com/gamingwithevets/sneky-og).
@@ -73,5 +73,5 @@ True
 False
 ```
 
-Also, the Linux port currently **will not run** on the *Windows Subsystem for Linux*, but a Linux binary *can* be built from WSL.  
-But maybe with some tweaks I can get it to run. So, if you ran the Linux port of Sneky on WSL without issue, PLEASE post it in **my Discord server** (link above) and how you did it!
+Sneky does not *officially* support WSL, but you can in fact run Sneky on WSL, but not as fast as Sneky running natively on Windows. I, GamingWithEvets (Sneky's current owner), have proved this on my Discord server (feel free to join with the link above):
+![Sneky on WSL](https://cdn.discordapp.com/attachments/885798046460411925/999876805773238332/snekywsl.png)
