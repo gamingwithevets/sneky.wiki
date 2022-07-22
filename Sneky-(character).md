@@ -1,4 +1,4 @@
-**Sneky** is the game's protagonist. He usually wears a green color. He can change colors, which will give him different powers.
+**Sneky** is the game's protagonist. He's usually hungry, and his favorite food is apples. He usually wears a green color. He can change colors, which will give him different powers.
 
 [[/images/sneky_multicolor.png|alt=Multi-color Sneky]]
 
