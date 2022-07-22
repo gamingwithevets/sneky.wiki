@@ -59,7 +59,7 @@ Some modifications need to be made for the port:
 
 The equivalent to Windows' `%LOCALAPPDATA%` is `~/.config`. The newest non-prerelease build of Sneky is currently (still) using `/opt` to store settings and logs, however this directory is **root-protected**, which means Linux ports of Sneky that use `/opt` require the `sudo` command to run. Currently, the newest prerelease builds of Sneky are using `~/.config` for storing logs and settings, which is not root-protected.
 
-Linux's file system appears to be case-sensitive, whilst Windows' file systems (NTFS and FAT32) are not.  
+Linux appears to be case-sensitive, whilst Windows is not.  
 This makes Python code for Windows:
 ```python
 >>> import os
