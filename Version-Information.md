@@ -7,6 +7,7 @@ I remember that time when Severus asked me to make a 20x20 snake face pixel art.
 This is what it looks like (I have posted this on [my Discord server](https://gamingwithevets.github.io/redirector/discord.html), which you should join):
 
 ![Old Sneky.](https://cdn.discordapp.com/attachments/885798046460411925/913078420148211822/snake.png)
+
 It isn't good, but it's a great start. You can play it yourself [here](https://github.com/gamingwithevets/sneky-og).
 
 Severus and I then updated the game, but keeping the original script, which means **NOT** keeping anything aside from that script. I forgot that the original Sneky art was still on Severus' old laptop where I made them.
@@ -37,7 +38,7 @@ I added sound effects, the volume menu, the Clear Data menu, etc. Now it appears
 
 And then more content was added, like a video menu, revamped controls menu, high scores, and even a secret mode.
 
-And here we are today. It's July 2022, and Sneky is kind of abandoned now. I wonder if someday I would come back to Sneky.
+And now, it's August 2022 as of rewriting this. I just released [version 1.2.3](https://github.com/gamingwithevets/sneky/releases/tag/v1.2.3), probably the biggest update ever. Sneky deserves it, as it's still bigger than [my *other* Python project](https://github.com/gamingwithevets/quizprog).
 
 # Original release
 Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are Windows only**.  
