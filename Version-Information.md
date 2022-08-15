@@ -75,3 +75,4 @@ False
 
 Sneky does not *officially* support the Windows Subsystem for Linux, but you can in fact run Sneky on WSL, but not as fast as Sneky running natively on Windows. I, GamingWithEvets (Sneky's current owner), have proved this on my Discord server (feel free to join with the link above):
 ![Sneky on WSL](https://cdn.discordapp.com/attachments/885798046460411925/999876805773238332/snekywsl.png)
+(left: Sneky on Windows, right: Sneky on WSL)
