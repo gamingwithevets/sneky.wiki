@@ -11,4 +11,4 @@ This page lists all modes of Sneky, as of the latest prerelease build (v1.2.3-de
 | Unknown | Same as Normal theme | N/A | N/A | Depends on what settings were set | 3000 points in De Snake Mode |
 
 # How to win
-To win a mode in Sneky, you must gain enough points so that **no apples can spawn on-screen.** This means that one cannot win in modes where only one apple is on-screen at one time.
+To win a mode in Sneky, you must gain enough points so that **no apples can spawn on-screen.**
