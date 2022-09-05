@@ -24,7 +24,7 @@ In Settings > Controls, the player can find all the keys that can be remapped. T
 ### Splashes
 Splashes are obviously a reference to [*Minecraft*](https://minecraft.net). The splashes appear based on RNG and the current holiday (see below).
 
-There are two splash lists used: global splashes and holiday splashes. The global splashes can always appear regardless of holiday, while the holiday splashes are based on holidays. If there is no holiday, only one placeholder holiday splash is used: `8 ERROR.`, which is a reference to [a glitch in the original *Pokémon* Generation I games](https://bulbapedia.bulbagarden.net/wiki/0_ERROR).
+There are two splash lists used: global splashes and holiday splashes. The global splashes can always appear regardless of holiday, while the holiday splashes are based on holidays. If there is no holiday, only one placeholder holiday splash is used: `8 ERROR.`, which is a reference to [an error message in the original *Pokémon* Generation I games](https://bulbapedia.bulbagarden.net/wiki/Error_message).
 
 ### Themes
 Every time you load up Sneky, it checks the date to load a fitting theme. For example, on December 24th, Sneky loads the Christmas theme.  
