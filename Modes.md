@@ -1,4 +1,6 @@
-This page lists all modes of Sneky and unlock requirements as of the latest prerelease build (v1.3.0-pre3).
+This page lists all modes of Sneky and unlock requirements (v1.3.0-pre3).
+
+# Modes
 
 | Mode name (Normal theme) | Mode name (Christmas theme) | In-game description (Normal theme) | In-game description (Christmas theme) | Sneky's Color | Requirements to Unlock |
 |--|--|--|--|--|--|
