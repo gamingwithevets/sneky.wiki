@@ -6,7 +6,7 @@ To unlock these features, the player must unlock De Snake Mode first by getting 
 ## Turbo Mode
 Holding down the Turbo mode key *(default: LEFT CTRL)* will instantly bring Sneky to 100% speed. In Angry Apple mode, Turbo mode brings Sneky and the Angry Apple's speed to 33.33%.
 
-Turbo mode *cannot* be activated if the speed is already at 100% or over 33.33% for Angry Apple mode. *(planned; not fully added to the game)*
+Turbo mode *cannot* be activated if the speed is already at 100% or over 33.33% for Angry Apple mode.
 
 ## AI Snake
 Pressing the AI Snake key *(default: X)* will turn on AI Snake mode. In this mode, Sneky will control himself. He's not that good, but he gets the job done. A red square will also appear above the apple Sneky is targeting. Pressing the AI Snake key again will disable AI Snake mode, allowing the player to regain control of Sneky.
@@ -17,7 +17,7 @@ If AI Snake mode is activated at 100% speed, the "cheater" flag is set, which di
 
 # Miscellaneous
 ### Dark Mode
-Dark mode is a reference to the "dark mode vs. light mode" debate. It even uses the color from Discord's dark mode.
+Dark mode is a reference to the "dark mode vs. light mode" debate. It even uses the color from [*Discord*](https://discord.com)'s dark mode.
 
 ### Legacy Experience
 The legacy experience makes the game look and feel of [the original Sneky prototype build](../../../sneky-og). This can be combined with dark mode to create the best play experience.
@@ -25,7 +25,7 @@ The legacy experience makes the game look and feel of [the original Sneky protot
 ### Key Rebinding
 Key rebinding or key remapping is a very rare feature in Pygame games and is in itself a reference to the same feature in lots of popular games.
 
-In Settings > Controls, the player can find all the keys that can be remapped. The player can remap the keys at will, but control key binds cannot conflict which each other. *(planned; not implemented)*
+In Settings > Controls, the player can find all the keys that can be remapped. The player can remap the keys at will, ~~but control key binds cannot conflict which each other.~~ *(planned; not implemented yet)*
 
 ### Holidays
 Sneky has "holidays" which are activated based on the date.  For example, on January 19 the "GWE's birthday" holiday is activated.  
