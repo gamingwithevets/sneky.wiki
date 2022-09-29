@@ -8,7 +8,7 @@ This page lists all modes of Sneky, as of the latest prerelease build (v1.2.3-de
 | Angry Apple | Angry Treat | You are an angry apple! You're tired of Sneky eating all of your apple friends, so you try to escape him by running out of the playfield! Escape Sneky to get points. You'll get faster, but so does Sneky. If Sneky dies, you win! But if he eats you, you lose! | You are an angry candy cone! You see that Sneky has eaten too much cones and isn\'t stopping! He's gonna get fat at this rate. So you try to escape him! Then you'll get a point and you and Sneky will speed up. If Sneky dies, you win! But if he eats you, you lose! | Green | 40 points in Portal Border |
 | Ultimate Snake | Same as Normal theme | Sneky switches color and power every time you collect a certain amount of apples. Let's use Sneky's powers to win! | Sneky switches color and power every time you collect a certain amount of candy cones. Let's use Sneky's powers to win! | Super Yellow -> Green -> Light Blue -> Ultra Instinct White | 30 points in Angry Apple |
 | De Snake Mode | Same as Normal theme | The Debug Mode of Sneky. Like cheating? This is for you! Sneky can now walk through himself, turn around, and even walk through the portal borders! | Same as Normal theme | Light Blue | 90 points in Ultimate Snake |
-| Unknown | Same as Normal theme | N/A | N/A | Depends on what settings were set | 3000 points in De Snake Mode |
+| Unknown | Same as Normal theme | N/A | N/A | Depends on what settings were set | 3000 points in any mode |
 
 # How to win
 To win a mode in Sneky, you must gain enough points so that **no apples can spawn on-screen**, meaning that you have to make Sneky's body fill the playfield.
