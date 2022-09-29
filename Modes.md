@@ -1,4 +1,4 @@
-This page lists all modes of Sneky, as of the latest prerelease build (v1.2.3-dev5).
+This page lists all modes of Sneky, as of the latest prerelease build (v1.3.0-pre3).
 
 | Mode name (Normal theme) | Mode name (Christmas theme) | In-game description (Normal theme) | In-game description (Christmas theme) | Sneky's Color | Requirements to Unlock |
 |--|--|--|--|--|--|
