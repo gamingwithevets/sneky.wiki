@@ -40,6 +40,36 @@ And then more content was added, like a video menu, revamped controls menu, high
 
 And now, it's August 2022 as of rewriting this. I just released [version 1.2.3](https://github.com/gamingwithevets/sneky/releases/tag/v1.2.3), probably the biggest update ever. Sneky deserves it, as it's still bigger than [my *other* Python project](https://github.com/gamingwithevets/quizprog).
 
+## Timeline
+(as of September 31, 2022)
+| Time | Event |
+|--|--|
+| November 28(?), 2021 | Development on Sneky is started. |
+| December 11, 2021 | [Beta v1.0.4](../../releases/tag/b1.0.4) is uploaded to GitHub.<br>[Beta v1.1.0](../../releases/tag/b1.1.0) is uploaded to GitHub. |
+| December 13, 2021 | [Beta v1.2.0](../../releases/tag/b1.2.0) is uploaded to GitHub.<br>[v1.0.0](../../releases/tag/v1.0.0) is uploaded to GitHub. |
+| December 14, 2021 | [v1.0.0b](../../releases/tag/v1.0.0b) is uploaded to GitHub. |
+| December 15, 2021 | [v1.1.0](../../releases/tag/v1.1.0) is uploaded to GitHub. |
+| December 18, 2021 | [v1.1.1](../../releases/tag/v1.1.1) is uploaded to GitHub. |
+| December 24, 2021 | [v1.1.1 - Christmas Edition](../../releases/tag/v1.1.1_christmas) is uploaded to GitHub. |
+| December 25, 2021 | [v1.1.1 - Christmas Edition Revision 1 + Source code](../../releases/tag/v1.1.1_christmas_src) is uploaded to GitHub. |
+| February 7, 2022 | [v1.2.0](../../releases/tag/v1.2.0) is uploaded to GitHub. Christmas edition is merged with regular Sneky. |
+| February 8, 2022 | [v1.2.1](../../releases/tag/v1.2.1) is uploaded to GitHub. Sneky is ported to Linux. |
+| February 11, 2022 | [v1.2.2-dev1](../../releases/tag/v1.2.2-dev1) is uploaded to GitHub. |
+| February 24, 2022 | [v1.3.0-dev1](../../releases/tag/v1.3.0-dev1) is uploaded to GitHub. The first updater prototype is implemented. |
+| March 22, 2022 | [v1.3.0-dev2](../../releases/tag/v1.3.0-dev2) is uploaded to GitHub. The updater is updated. |
+| April 9, 2022 | [v1.2.2](../../releases/tag/v1.2.2) is uploaded to GitHub. An x86 binary is available. |
+| April 19, 2022 | [v1.2.3-dev](../../releases/tag/v1.2.3-dev) is uploaded to GitHub. Sneky's gameplay lag is fixed.<br>[v1.2.3-dev2](../../releases/tag/v1.2.3-dev2) is uploaded to GitHub. |
+| May 7, 2022 | [v1.2.3-dev3](../../releases/tag/v1.2.3-dev3) is uploaded to GitHub. High scores and a pre-1.2.3 to 1.2.3 save format converter are added. |
+| May 8, 2022 | [v1.2.3-dev4](../../releases/tag/v1.2.3-dev4) is uploaded to GitHub. The pre-1.2.3 to 1.2.3 save format converter is fixed. |
+| June 2, 2022 | [v1.2.3-dev5](../../releases/tag/v1.2.3-dev5) is uploaded to GitHub. An experimental "native playfield" is added. |
+| August 15, 2022 | [v1.2.3](../../releases/tag/v1.2.3) is uploaded to GitHub. Features from the prerelease versions are officially added. |
+| August 22, 2022 | [v1.3.0-new-dev1](../../releases/tag/v1.3.0-new-dev1) is uploaded to GitHub. Partial touchscreen support is added. |
+| August 29, 2022 | [v1.3.0-new-dev2](../../releases/tag/v1.3.0-new-dev2) is uploaded to GitHub. Swiping is added. |
+| August 31, 2022 | [v1.3.0-pre1](../../releases/tag/v1.3.0-pre1) is uploaded to GitHub. The Halloween theme is added. |
+| September 5, 2022 | [v1.3.0-pre2](../../releases/tag/v1.3.0-pre2) is uploaded to GitHub. |
+| September 29, 2022 | [v1.3.0-pre3](../../releases/tag/v1.3.0-pre3) is uploaded to GitHub. The AI Snake mode pathfinding algorithm is improved. |
+| September 30, 2022 | [v1.3.0-pre4](../../releases/tag/v1.3.0-pre4) is uploaded to GitHub. The AI Snake mode pathfinding algorithm is improved again. |
+
 # Original release
 Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are Windows only**.  
 Plus, up until v1.0.0b, Sneky had to be **built from scratch**.  
