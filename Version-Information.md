@@ -41,13 +41,13 @@ And then more content was added, like a video menu, revamped controls menu, high
 And now, it's August 2022 as of rewriting this. I just released [version 1.2.3](https://github.com/gamingwithevets/sneky/releases/tag/v1.2.3), probably the biggest update ever. Sneky deserves it, as it's still bigger than [my *other* Python project](https://github.com/gamingwithevets/quizprog).
 
 ## Timeline
-(as of September 31, 2022)
+(as of December 23, 2022)
 | Time | Event |
 |--|--|
 | November 28(?), 2021 | Development on Sneky is started. |
-| December 11, 2021 | [Beta v1.0.4](../../releases/tag/b1.0.4) is uploaded to GitHub.<br>[Beta v1.1.0](../../releases/tag/b1.1.0) is uploaded to GitHub. |
-| December 13, 2021 | [Beta v1.2.0](../../releases/tag/b1.2.0) is uploaded to GitHub.<br>[v1.0.0](../../releases/tag/v1.0.0) is uploaded to GitHub. |
-| December 14, 2021 | [v1.0.0b](../../releases/tag/v1.0.0b) is uploaded to GitHub. |
+| December 11, 2021 | [Beta v1.0.4](../../releases/tag/b1.0.4) is uploaded to GitHub.<br>[Beta v1.1.0](../../releases/tag/b1.1.0) is uploaded to GitHub. (uploaded about 9 hrs after Beta v1.0.4) |
+| December 13, 2021 | [Beta v1.2.0](../../releases/tag/b1.2.0) is uploaded to GitHub.<br>[v1.0.0](../../releases/tag/v1.0.0) is uploaded to GitHub. ((uploaded about 8 hrs after Beta v1.2.0) |
+| December 14, 2021 | [v1.0.0 (reupload)](../../releases/tag/v1.0.0b) is uploaded to GitHub. |
 | December 15, 2021 | [v1.1.0](../../releases/tag/v1.1.0) is uploaded to GitHub. |
 | December 18, 2021 | [v1.1.1](../../releases/tag/v1.1.1) is uploaded to GitHub. |
 | December 24, 2021 | [v1.1.1 - Christmas Edition](../../releases/tag/v1.1.1_christmas) is uploaded to GitHub. |
@@ -69,10 +69,14 @@ And now, it's August 2022 as of rewriting this. I just released [version 1.2.3](
 | September 5, 2022 | [v1.3.0-pre2](../../releases/tag/v1.3.0-pre2) is uploaded to GitHub. |
 | September 29, 2022 | [v1.3.0-pre3](../../releases/tag/v1.3.0-pre3) is uploaded to GitHub. The AI Snake mode pathfinding algorithm is improved. |
 | September 30, 2022 | [v1.3.0-pre4](../../releases/tag/v1.3.0-pre4) is uploaded to GitHub. The AI Snake mode pathfinding algorithm is improved again. |
+| October 2, 2022 | [v1.3.0 - Release Candidate](../../releases/tag/v1.3.0-rc) is uploaded to GitHub. |
+| October 3, 2022 | [v1.3.0 - Release Candidate 2](../../releases/tag/v1.3.0-rc2) is uploaded to GitHub. |
+| December 21, 2022 | [v1.3.0](../../releases/tag/v1.3.0) is uploaded to GitHub. |
+| December 22, 2022 | [v1.3.0 - Post-release 1](../../releases/tag/v1.3.0_01) is uploaded to GitHub. |
 
 # Original release
 Sneky was coded and tested on Windows. Up until v1.2.1, **all Sneky builds are Windows only**.  
-Plus, up until v1.0.0b, Sneky had to be **built from scratch**.  
+Plus, up until v1.0.0 (reupload), Sneky had to be **built from scratch**.  
 Thankfully, Sneky is *not* made in C or C++, so getting it to run is pretty simple, plus you don't need GCC or a Linux-based terminal.
 
 Today, *some* development builds still have to be built from scratch, but that's no problem.
