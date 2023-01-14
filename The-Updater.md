@@ -6,4 +6,4 @@ The Updates menu has an option to disable auto-updating as well as enabling prer
 
 # How it works
 `updater.py` is the script that handles all the update-checking. It uses the **GitHub REST API** to check for updates.  
-Each time the script checks for updates, it makes requests to the API to get data. If you check for updates too much, due to the [rate limit](https://docs.github.com/en/rest/overview/resources-in-the-rest-api#rate-limit), updates can no longer be checked until exactly one hour has passed since the first request made in the previous hour.
+Each time the script checks for updates, it makes requests to the API to get data. If you check for updates too much, due to the [rate limit](https://docs.github.com/en/rest/overview/resources-in-the-rest-api#rate-limits), updates can no longer be checked until exactly one hour has passed since the first request made in the previous hour.
